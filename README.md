@@ -143,9 +143,12 @@ Always exploring new ideas and working on improving my development skills.
 </h3>
 
 
+
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:002B36,50:008B8B,100:00E5FF&animation=fadeIn&fontAlignY=38" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:008B8B,100:002B36&height=120&section=footer" width="100%"/>
 </p>
+
 
 
 
