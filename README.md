@@ -1,7 +1,5 @@
 
-<p align="center">
-  <img src="assets/ai-robotics-banner.png" width="100%" alt="Futuristic AI and Robotics Banner"/>
-</p>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:002B36,50:008B8B,100:00E5FF&height=220&section=header&text=Prerana%20Badugu&fontSize=48&fontColor=00E5FF&animation=fadeIn&fontAlignY=38" width="100%" />
 </p>
