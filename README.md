@@ -7,6 +7,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=700&lines=Aspiring+Software+Developer;CSE+(AI+%26+ML)+Student;Full+Stack+Development+Enthusiast;Exploring+Artificial+Intelligence;Learning+%7C+Building+%7C+Growing" />
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=baduguprerana-hub&label=Visitors&color=00C6FF&style=for-the-badge" alt="Visitors"/>
+  <img src="https://img.shields.io/github/followers/baduguprerana-hub?label=Followers&style=for-the-badge&color=007BFF&logo=github" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/stars/baduguprerana-hub?label=Stars&style=for-the-badge&color=007BFF&logo=github" alt="GitHub stars"/>
+</p>
+
+
 <h3 align="center">
   Turning ideas into code and building my future with technology.
 </h3>
