@@ -142,9 +142,11 @@ Always exploring new ideas and working on improving my development skills.
   💙 Thanks for visiting my GitHub profile!
 </h3>
 
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,50:007BFF,100:001F3F&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:002B36,50:008B8B,100:00E5FF&height=220&section=header&text=Prerana%20Badugu&fontSize=48&fontColor=00E5FF&animation=fadeIn&fontAlignY=38" width="100%" />
 </p>
+
 
 
  
