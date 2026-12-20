@@ -1,7 +1,9 @@
 
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:007BFF,100:00C6FF&height=220&section=header&text=Prerana%20Badugu&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:002B36,50:008B8B,100:00E5FF&height=220&section=header&text=Prerana%20Badugu&fontSize=48&fontColor=00E5FF&animation=fadeIn&fontAlignY=38" width="100%" />
 </p>
+
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=700&lines=Aspiring+Software+Developer;CSE+(AI+%26+ML)+Student;Full+Stack+Development+Enthusiast;Exploring+Artificial+Intelligence;Learning+%7C+Building+%7C+Growing" />
